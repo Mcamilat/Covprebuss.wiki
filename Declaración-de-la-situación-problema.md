@@ -1,0 +1,1 @@
+![Declaración de la situación problema](https://i.postimg.cc/RFLsCzcc/Declaraci-n-de-la-situaci-n-problema.png)
