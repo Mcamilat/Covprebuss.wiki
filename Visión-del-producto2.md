@@ -1,0 +1,1 @@
+![Visión del producto2](https://i.postimg.cc/d31V4w66/Visi-n-del-producto2.png)
